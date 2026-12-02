@@ -64,6 +64,13 @@ links:
     url: https://arxiv.org/pdf/2610.07782
   - type: source
     url: https://arxiv.org/abs/2610.07782
+  - type: poster
+    url: /publications/coapkv-mlforsys2026/poster.pdf
+
+image:
+  caption: ''
+  focal_point: ''
+  preview_only: false
 
 projects:
   - edge-llm-inference
